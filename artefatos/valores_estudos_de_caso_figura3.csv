@@ -1,0 +1,16 @@
+Regime,Trecho,Índice,Série / Modelo,t (Mês 21),t+1 (Mês 22),t+2 (Mês 23),t+3 (Mês 24),MAE no Trecho
+Degradação Gradual (ICM ↑),Trecho #6200,6200,Real (ICM DNIT),18.75,28.12,29.0,29.25,-
+Degradação Gradual (ICM ↑),Trecho #6200,6200,Naive Baseline (Persistência),18.75,18.75,18.75,18.75,10.04
+Degradação Gradual (ICM ↑),Trecho #6200,6200,LSTM-FCNN (Baseline),18.75,29.16,28.59,28.13,0.86
+Degradação Gradual (ICM ↑),Trecho #6200,6200,TFT (Baseline),18.75,30.49,29.06,28.15,1.18
+Degradação Gradual (ICM ↑),Trecho #6200,6200,SimpleRNN (Decomposto MM),18.75,30.85,28.35,28.43,1.4
+Intervenção / Manutenção (ICM ↓),Trecho #21512,21512,Real (ICM DNIT),72.5,45.94,45.62,50.25,-
+Intervenção / Manutenção (ICM ↓),Trecho #21512,21512,Naive Baseline (Persistência),72.5,72.5,72.5,72.5,25.23
+Intervenção / Manutenção (ICM ↓),Trecho #21512,21512,LSTM-FCNN (Baseline),72.5,47.68,46.78,46.19,2.32
+Intervenção / Manutenção (ICM ↓),Trecho #21512,21512,TFT (Baseline),72.5,46.03,46.32,50.77,0.44
+Intervenção / Manutenção (ICM ↓),Trecho #21512,21512,SimpleRNN (Decomposto MM),72.5,48.2,48.77,48.32,2.45
+Deterioração Abrupta (ICM ↑↑),Trecho #214,214,Real (ICM DNIT),31.25,44.62,60.25,49.75,-
+Deterioração Abrupta (ICM ↑↑),Trecho #214,214,Naive Baseline (Persistência),31.25,31.25,31.25,31.25,20.29
+Deterioração Abrupta (ICM ↑↑),Trecho #214,214,LSTM-FCNN (Baseline),31.25,49.64,50.04,49.68,5.1
+Deterioração Abrupta (ICM ↑↑),Trecho #214,214,TFT (Baseline),31.25,46.71,47.7,51.19,5.36
+Deterioração Abrupta (ICM ↑↑),Trecho #214,214,SimpleRNN (Decomposto MM),31.25,43.05,44.27,44.08,7.74

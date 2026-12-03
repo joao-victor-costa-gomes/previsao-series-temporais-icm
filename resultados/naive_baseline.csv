@@ -1,0 +1,2 @@
+Dataset,Modelo,MAE_Global,RMSE_Global,MASE_Global,sMAPE_Global_%,DTW_Medio,MAE_t+1,MAE_t+2,MAE_t+3
+Todos (Referência),Naive Baseline (Persistência t),6.4129,9.0068,1.0497,52.9691,19.2387,2.9314,8.4777,7.8296

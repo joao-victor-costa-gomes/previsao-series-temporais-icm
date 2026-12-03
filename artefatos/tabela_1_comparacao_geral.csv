@@ -1,0 +1,13 @@
+Modelo,Melhor Base,MAE,RMSE,MASE,sMAPE (%),DTW,MAE t+1,MAE t+2,MAE t+3,Treino (s)
+Naive Baseline (Persistência t),Todos (Referência),6.4129,9.0068,1.0497,52.97,19.2387,2.9314,8.4777,7.8296,-
+LSTM-FCNN,Baseline,6.4566,9.0256,1.0568,53.83,19.359,3.3531,8.2708,7.7459,1.36
+Temporal Fusion Transformer (TFT),Baseline,6.5131,9.0269,1.0661,54.22,19.4278,3.4416,8.1289,7.9687,41.85
+SimpleRNN (Elman),Decomposto (MM),6.5733,9.0985,1.0759,54.83,19.6377,3.3961,8.3692,7.9546,2.52
+GRU (Gated Recurrent Unit),Decomposto (MM),6.7149,9.2702,1.0991,54.96,20.0531,3.5258,8.6223,7.9967,6.4
+Híbrido (WaveNet + SimpleRNN),Decomposto (MM),6.7666,9.3811,1.1076,55.58,20.0211,3.638,8.6371,8.0247,13.9
+CNN-BiLSTM-Attention,Baseline,6.8007,9.5169,1.1132,54.99,20.3636,3.506,8.8444,8.0518,2.98
+LSTM (Long Short-Term Memory),Baseline,6.8191,9.4922,1.1162,55.35,20.3233,3.5461,8.7507,8.1605,3.6
+XGBoost Regressor,Baseline,6.8283,9.2853,1.1177,55.78,20.3879,3.5179,8.7604,8.2066,0.74
+WaveNet (Dilated Causal Conv1D),Baseline,6.8453,9.3204,1.1205,55.99,20.5024,3.5282,8.6555,8.3521,1.84
+CNN-1D Canônica,Espectral (Wavelet),7.0789,9.6763,1.1587,56.95,21.1667,3.9849,8.8821,8.3698,3.26
+Decision Tree Regressor,Decomposto (MM),7.3435,9.6674,1.202,58.6,21.9889,3.9329,9.4069,8.6907,5.61

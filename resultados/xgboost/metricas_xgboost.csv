@@ -1,0 +1,5 @@
+Dataset,Modelo,MAE_Global,RMSE_Global,MASE_Global,sMAPE_Global_%,DTW_Medio,MAE_t+1,MAE_t+2,MAE_t+3,Tempo_Treino_s,Hiperparametros
+Todos (Referência),Naive Baseline (Persistência t),6.4129,9.0068,1.0497,52.9691,19.2387,2.9314,8.4777,7.8296,-,-
+1. Baseline (Climático),XGBoost Regressor,6.8283,9.2853,1.1177,55.7752,20.3879,3.5179,8.7604,8.2066,0.74,"depth=4, lr=0.05, trees=[118, 102, 162]"
+2. Decomposto (Médias Móveis),XGBoost Regressor,6.8857,9.3136,1.1271,55.9797,20.5671,3.4891,8.7847,8.3833,2.05,"depth=6, lr=0.03, trees=[146, 152, 325]"
+3. Espectral (Wavelet Haar),XGBoost Regressor,6.8627,9.279,1.1233,55.9681,20.4729,3.5112,8.8827,8.194,1.1,"depth=4, lr=0.05, trees=[85, 76, 200]"

@@ -1,0 +1,12 @@
+Modelo,MAE Baseline,MAE Decomposto (MM),Δ MM (%),MAE Wavelet (Haar),Δ Wavelet (%)
+LSTM-FCNN,6.4566,6.7951,+5.24%,7.0106,+8.58%
+Temporal Fusion Transformer (TFT),6.5131,6.7298,+3.33%,6.7222,+3.21%
+SimpleRNN (Elman),6.7533,6.5733,-2.67%,6.8263,+1.08%
+GRU (Gated Recurrent Unit),7.0698,6.7149,-5.02%,7.0019,-0.96%
+Híbrido (WaveNet + SimpleRNN),7.2397,6.7666,-6.53%,7.5621,+4.45%
+CNN-BiLSTM-Attention,6.8007,6.9683,+2.46%,6.9423,+2.08%
+LSTM (Long Short-Term Memory),6.8191,6.9533,+1.97%,6.9646,+2.13%
+XGBoost Regressor,6.8283,6.8857,+0.84%,6.8627,+0.50%
+WaveNet (Dilated Causal Conv1D),6.8453,6.8839,+0.56%,7.0872,+3.53%
+CNN-1D Canônica,7.5738,7.1404,-5.72%,7.0789,-6.53%
+Decision Tree Regressor,7.3467,7.3435,-0.04%,7.4087,+0.84%

@@ -1,0 +1,5 @@
+Dataset,Modelo,MAE_Global,RMSE_Global,MASE_Global,sMAPE_Global_%,DTW_Medio,MAE_t+1,MAE_t+2,MAE_t+3,Tempo_Treino_s,Hiperparametros
+Todos (Referência),Naive Baseline (Persistência t),6.4129,9.0068,1.0497,52.9691,19.2387,2.9314,8.4777,7.8296,-,-
+1. Baseline (Climático),WaveNet (Dilated Causal Conv1D),6.8453,9.3204,1.1205,55.992,20.5024,3.5282,8.6555,8.3521,1.84,"ch=64, d=(1, 2, 4, 8), lr=0.001, drop=0.1, ep=1"
+2. Decomposto (Médias Móveis),WaveNet (Dilated Causal Conv1D),6.8839,9.3664,1.1268,55.8172,20.5855,3.6478,8.679,8.3248,5.3,"ch=32, d=(1, 2, 4, 8), lr=0.001, drop=0.1, ep=3"
+3. Espectral (Wavelet Haar),WaveNet (Dilated Causal Conv1D),7.0872,9.6392,1.1601,56.2772,21.2303,3.3874,9.198,8.6763,1.87,"ch=64, d=(1, 2, 4, 8), lr=0.001, drop=0.1, ep=1"

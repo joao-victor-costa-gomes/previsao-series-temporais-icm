@@ -1,0 +1,5 @@
+Dataset,Modelo,MAE_Global,RMSE_Global,MASE_Global,sMAPE_Global_%,DTW_Medio,MAE_t+1,MAE_t+2,MAE_t+3,Tempo_Treino_s,Hiperparametros
+Todos (Referência),Naive Baseline (Persistência t),6.4129,9.0068,1.0497,52.9691,19.2387,2.9314,8.4777,7.8296,-,-
+1. Baseline (Climático),GRU (Gated Recurrent Unit),7.0698,9.8105,1.1572,56.1616,21.1338,3.804,9.0886,8.3167,5.05,"h=64, layers=2, lr=0.001, drop=0.2, ep=4"
+2. Decomposto (Médias Móveis),GRU (Gated Recurrent Unit),6.7149,9.2702,1.0991,54.961,20.0531,3.5258,8.6223,7.9967,6.4,"h=64, layers=1, lr=0.001, drop=0.1, ep=5"
+3. Espectral (Wavelet Haar),GRU (Gated Recurrent Unit),7.0019,9.5003,1.1461,56.4176,20.9014,3.7356,8.9693,8.3007,6.42,"h=64, layers=1, lr=0.001, drop=0.1, ep=5"

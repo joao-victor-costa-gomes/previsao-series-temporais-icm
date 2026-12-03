@@ -1,0 +1,5 @@
+Dataset,Modelo,MAE_Global,RMSE_Global,MASE_Global,sMAPE_Global_%,DTW_Medio,MAE_t+1,MAE_t+2,MAE_t+3,Tempo_Treino_s,Hiperparametros
+Todos (Referência),Naive Baseline (Persistência t),6.4129,9.0068,1.0497,52.9691,19.2387,2.9314,8.4777,7.8296,-,-
+1. Baseline (Climático),CNN-BiLSTM-Attention,6.8007,9.5169,1.1132,54.9929,20.3636,3.506,8.8444,8.0518,2.98,"f=64, h=64, layers=1, lr=0.001, drop=0.1, ep=2"
+2. Decomposto (Médias Móveis),CNN-BiLSTM-Attention,6.9683,9.4915,1.1406,56.2115,20.8539,3.6582,8.9397,8.307,9.25,"f=64, h=128, layers=2, lr=0.0005, drop=0.2, ep=4"
+3. Espectral (Wavelet Haar),CNN-BiLSTM-Attention,6.9423,9.5693,1.1363,56.0051,20.7831,3.6876,8.8576,8.2817,9.14,"f=64, h=128, layers=2, lr=0.0005, drop=0.2, ep=4"

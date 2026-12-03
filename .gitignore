@@ -1,0 +1,10 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Dados pesados e cache do Python
+datasets/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

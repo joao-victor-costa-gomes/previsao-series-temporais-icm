@@ -1,0 +1,5 @@
+Dataset,Modelo,MAE_Global,RMSE_Global,MASE_Global,sMAPE_Global_%,DTW_Medio,MAE_t+1,MAE_t+2,MAE_t+3,Tempo_Treino_s,Hiperparametros
+Todos (Referência),Naive Baseline (Persistência t),6.4129,9.0068,1.0497,52.9691,19.2387,2.9314,8.4777,7.8296,-,-
+1. Baseline (Climático),SimpleRNN (Elman),6.7533,9.4416,1.1054,55.285,20.1797,3.651,8.3027,8.3061,3.52,"h=128, layers=1, lr=0.001, drop=0.1, ep=3"
+2. Decomposto (Médias Móveis),SimpleRNN (Elman),6.5733,9.0985,1.0759,54.8303,19.6377,3.3961,8.3692,7.9546,2.52,"h=64, layers=1, lr=0.001, drop=0.1, ep=2"
+3. Espectral (Wavelet Haar),SimpleRNN (Elman),6.8263,9.2667,1.1174,55.7193,20.442,3.3761,8.7027,8.4002,1.2,"h=128, layers=1, lr=0.001, drop=0.1, ep=1"

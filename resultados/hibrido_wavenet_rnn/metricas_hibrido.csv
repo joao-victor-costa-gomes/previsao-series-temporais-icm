@@ -1,0 +1,5 @@
+Dataset,Modelo,MAE_Global,RMSE_Global,MASE_Global,sMAPE_Global_%,DTW_Medio,MAE_t+1,MAE_t+2,MAE_t+3,Tempo_Treino_s,Hiperparametros
+Todos (Referência),Naive Baseline (Persistência t),6.4129,9.0068,1.0497,52.9691,19.2387,2.9314,8.4777,7.8296,-,-
+1. Baseline (Climático),Híbrido (WaveNet + SimpleRNN),7.2397,9.8281,1.185,58.4832,21.3654,4.2357,9.0315,8.4521,9.3,"ch=32, h=64, d=(1, 2, 4), lr=0.001, drop=0.1, ep=5"
+2. Decomposto (Médias Móveis),Híbrido (WaveNet + SimpleRNN),6.7666,9.3811,1.1076,55.5799,20.0211,3.638,8.6371,8.0247,13.9,"ch=32, h=64, d=(1, 2, 4), lr=0.001, drop=0.1, ep=7"
+3. Espectral (Wavelet Haar),Híbrido (WaveNet + SimpleRNN),7.5621,10.0999,1.2378,59.3511,22.4839,4.3136,9.1609,9.212,10.19,"ch=64, h=128, d=(1, 2, 4), lr=0.001, drop=0.2, ep=5"

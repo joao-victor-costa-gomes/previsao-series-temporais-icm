@@ -1,0 +1,5 @@
+Dataset,Modelo,MAE_Global,RMSE_Global,MASE_Global,sMAPE_Global_%,DTW_Medio,MAE_t+1,MAE_t+2,MAE_t+3,Tempo_Treino_s,Hiperparametros
+Todos (Referência),Naive Baseline (Persistência t),6.4129,9.0068,1.0497,52.9691,19.2387,2.9314,8.4777,7.8296,-,-
+1. Baseline (Climático),Decision Tree Regressor,7.3467,9.7913,1.2025,58.4399,22.0017,3.9836,9.3778,8.6786,3.17,"depth=8, leaf=50"
+2. Decomposto (Médias Móveis),Decision Tree Regressor,7.3435,9.6674,1.202,58.6016,21.9889,3.9329,9.4069,8.6907,5.61,"depth=8, leaf=50"
+3. Espectral (Wavelet Haar),Decision Tree Regressor,7.4087,9.7873,1.2127,58.6623,22.1677,4.04,9.491,8.6949,5.46,"depth=8, leaf=50"

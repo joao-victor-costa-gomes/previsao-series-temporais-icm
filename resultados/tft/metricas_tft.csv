@@ -1,0 +1,5 @@
+Dataset,Modelo,MAE_Global,RMSE_Global,MASE_Global,sMAPE_Global_%,DTW_Medio,MAE_t+1,MAE_t+2,MAE_t+3,Tempo_Treino_s,Hiperparametros
+Todos (Referência),Naive Baseline (Persistência t),6.4129,9.0068,1.0497,52.9691,19.2387,2.9314,8.4777,7.8296,-,-
+1. Baseline (Climático),Temporal Fusion Transformer (TFT),6.5131,9.0269,1.0661,54.2247,19.4278,3.4416,8.1289,7.9687,41.85,"h=64, heads=4, lr=0.001, drop=0.2, ep=12"
+2. Decomposto (Médias Móveis),Temporal Fusion Transformer (TFT),6.7298,9.3627,1.1016,54.6347,20.1657,3.3908,8.7044,8.0943,8.85,"h=64, heads=4, lr=0.001, drop=0.1, ep=2"
+3. Espectral (Wavelet Haar),Temporal Fusion Transformer (TFT),6.7222,9.3105,1.1003,54.5483,20.1465,3.3678,8.6976,8.1011,8.98,"h=64, heads=4, lr=0.001, drop=0.1, ep=2"

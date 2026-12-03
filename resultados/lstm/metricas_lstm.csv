@@ -1,0 +1,5 @@
+Dataset,Modelo,MAE_Global,RMSE_Global,MASE_Global,sMAPE_Global_%,DTW_Medio,MAE_t+1,MAE_t+2,MAE_t+3,Tempo_Treino_s,Hiperparametros
+Todos (Referência),Naive Baseline (Persistência t),6.4129,9.0068,1.0497,52.9691,19.2387,2.9314,8.4777,7.8296,-,-
+1. Baseline (Climático),LSTM (Long Short-Term Memory),6.8191,9.4922,1.1162,55.3484,20.3233,3.5461,8.7507,8.1605,3.6,"h=128, layers=1, lr=0.001, drop=0.1, ep=3"
+2. Decomposto (Médias Móveis),LSTM (Long Short-Term Memory),6.9533,9.566,1.1381,56.0203,20.7521,3.7278,8.8286,8.3035,10.51,"h=64, layers=1, lr=0.001, drop=0.1, ep=8"
+3. Espectral (Wavelet Haar),LSTM (Long Short-Term Memory),6.9646,9.607,1.14,56.0688,20.8269,3.8732,8.7336,8.287,9.83,"h=128, layers=2, lr=0.0005, drop=0.2, ep=7"
